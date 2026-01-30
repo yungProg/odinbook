@@ -73,3 +73,5 @@ group :development do
 end
 
 gem "devise", "~> 5.0"
+
+gem "rspec-rails", "~> 8.0", ">= 8.0.2"
