@@ -71,3 +71,5 @@ group :development do
   gem "guard"
   gem "guard-rspec", require: false
 end
+
+gem "devise", "~> 5.0"
